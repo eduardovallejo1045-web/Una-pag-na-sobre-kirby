@@ -1,0 +1,166 @@
+ul{
+    list-style-type: none;     
+    margin: 0;     
+    padding: 0;     
+    overflow: hidden;     
+    background-color: rgb(255, 142, 230); 
+    border-radius: 25px; 
+} 
+li a{     
+    display: block;     
+    color: white;     
+    padding: 14px 16px;     
+    text-decoration: none; 
+} 
+li{     
+    float: left; 
+} 
+li a:hover{     
+    background-color: rgb(90, 0, 102); 
+    border-radius: 25px;
+} 
+body {
+    font-family: cursive;
+    background-color: #b99898;
+    color: #111;
+    margin: 40px;
+    padding: 20px;
+    border: 12px double #000000;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    line-height: 1.6;
+
+    /* Fondo con textura de papel */
+    background-image: url("papel1.png"); /* tu imagen de textura */
+    background-size: cover;         /* que cubra toda la pantalla */
+    background-repeat: repeat;    /* se repite si es pequeña */
+    background-attachment: fixed; /* efecto fijo al hacer scroll */
+    /* Color encima de la imagen */
+    background-color: rgba(0, 0, 0, 0.4); /* negro semitransparente */
+    background-blend-mode: multiply;      /* mezcla oscura */
+    background-color: #fff;
+    background-image: -moz-element();
+
+}
+.XD{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.XD img {
+    width: 400px;
+    height: 300px;
+    border: 2px solid #00ff73;
+    border-radius: 13px;
+    box-shadow: 4px 7px 7px 0px #000042;
+    cursor: pointer;
+    margin: 10px;
+    transition: 400ms;
+}
+.XD img:hover{
+    filter: grayscale(1);
+    transform: scale(1.03);
+}
+/*mas clases DIV*/
+.PA{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.PA img {
+    width: 400px;
+    height: 300px;
+    border: 2px solid #00ff73;
+    border-radius: 17px;
+    box-shadow: 4px 7px 7px 0px #000042;
+    cursor: pointer;
+    margin: 10px;
+    transition: 400ms;
+}
+.PA img:hover{
+    filter: grayscale(1);
+    transform: scale(1.03);
+}
+
+
+
+/* Encabezado del periódico */
+header {
+    text-align: center;
+    border-bottom: 4px double #000;
+    padding: 20px;
+    font-size: 2.5em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Contenedor principal con columnas */
+main {
+    column-count: 3;       /* Número de columnas estilo periódico */
+    column-gap: 30px;      /* Espacio entre columnas */
+    padding: 20px;
+}
+
+/* Titulares */
+h1, h2, h3 {
+    font-family: cursive;
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #333;
+}
+p{
+    font-size: large;
+}
+/* Artículos */
+article {
+    margin-bottom: 20px;
+    break-inside: avoid;   /* Evita que un artículo se corte entre columnas */
+}
+
+/* Imágenes estilo periódico */
+article img {
+    max-width: 100%;
+    display: flex;
+    margin: 10px auto;
+    border: 3px solid #413434;
+}
+article img:hover{
+     none 
+           
+
+}
+/* Pie de página */
+footer {
+    text-align: center;
+    border-top: 2px solid #000;
+    padding: 15px;
+    font-size: 0.9em;
+    color: #555;
+}
+/*CARRUSEL*/
+.carrusel {
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  position: relative;
+}
+
+.carrusel-contenedor {
+  display: flex;
+  width: calc(200%); /* el doble porque duplicamos imágenes */
+  animation: deslizar 30s linear infinite; /* velocidad constante */
+}
+
+.carrusel-contenedor img {
+  width: 100%;
+  height: 600px;
+  object-fit: cover;
+}
+
+/* Animación continua */
+@keyframes deslizar {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); } /* se mueve la mitad del contenedor */
+}
